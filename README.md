@@ -12,6 +12,7 @@ ML Engineer exploring:
 - Ultralytics Library
 - Small object detections
 - Thermal & HIT Dataset
+- Ship Detection
 ---
 
 # Tech Stack
