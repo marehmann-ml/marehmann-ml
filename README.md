@@ -15,7 +15,7 @@ ML Engineer exploring:
 - Ship Detection
 ---
 
-# Tech Stack
+# Tech Stack:
 
 - Python
 - OpenCV
