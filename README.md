@@ -28,12 +28,13 @@ ML Engineer exploring:
 
 # Current Focus
 
-- Digital Image Processing
-- Object Tracking
-- OpenCV & YOLOv8
-- Object Detection
-- Raster & GeoTIFF Handling
-- Dataset Preprocessing
+- Digital Image Processing.
+- Object Tracking.
+- OpenCV & YOLOv8.
+- Object Detection.
+- Object Tracking.
+- Raster & GeoTIFF Handling.
+- Dataset Preprocessing.
 - Computer Vision Workflows.
 ---
 
